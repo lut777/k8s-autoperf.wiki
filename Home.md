@@ -13,7 +13,7 @@
 ​		安装依赖(以 centos 为例):
 
 ```shell
-yum install python3 python3-pip3 perf -y
+yum install python3 python3-pip3 perf perl* -y
 pip3 install pyyaml
 ```
 
