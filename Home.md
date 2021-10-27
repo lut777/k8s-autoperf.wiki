@@ -10,7 +10,7 @@
 
 ##### 如何使用:
 
-                安装包含子项目在内的整个项目:
+​		安装包含子项目在内的整个项目:
 
 ```shell
 git clone --recurse-submodules  https://github.com/kubeovn/k8s-autoperf.git
