@@ -15,6 +15,7 @@
 ```shell
 git clone --recurse-submodules  https://github.com/kubeovn/k8s-autoperf.git
 ```
+
 ​		安装依赖(以 centos 为例):
 
 ```shell
